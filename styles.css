@@ -543,7 +543,6 @@ p {
     }
 }
 
-/* 3D hover effect for the entire form */
 .form-box:hover {
     transform: rotateX(5deg) rotateY(5deg);
     transition: transform 0.5s ease;
