@@ -548,7 +548,6 @@ p {
     transition: transform 0.5s ease;
 }
 
-/* Additional animations for form elements */
 .input-group, .remember-forgot, .login-btn, .signup-link {
     animation: fadeInUp 0.5s forwards;
     opacity: 0;
